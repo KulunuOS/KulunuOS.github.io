@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-building-vision-language-action-policies-for-robotic-manipulation",
+        },{id: "post-assembly-perception-trials-with-isaac-lab-arena",
+        
+          title: "Assembly Perception Trials with Isaac Lab Arena",
+        
+        description: "My Isaac Lab Arena trials: environment and camera checks, synthetic RGB-D captures and PVRA-lite pose estimation.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/robotic-assembly-with-nvidia-isaac/";
+          
+        },
+      },{id: "post-building-vision-language-action-policies-for-robotic-manipulation",
         
           title: "Building Vision-Language-Action Policies for Robotic Manipulation",
         
