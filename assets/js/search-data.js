@@ -10,22 +10,15 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-articles",
-          title: "articles",
-          description: "",
+          title: "Articles",
+          description: "Writing on robotics, computer vision and machine learning.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/articles/index.html";
           },
-        },{id: "nav-blog",
-          title: "blog",
-          description: "A portfolio of research projects, software prototypes, and visual work.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/blog/";
-          },
         },{id: "nav-repositories",
-          title: "repositories",
-          description: "Selected GitHub repositories that showcase research software, robotics tools, and portfolio projects.",
+          title: "Repositories",
+          description: "Research software and engineering projects in robotic perception, simulation and manipulation.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
